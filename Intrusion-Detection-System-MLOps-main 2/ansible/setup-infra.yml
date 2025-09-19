@@ -1,0 +1,6 @@
+---
+- name: Setup Docker
+  hosts: local
+  become: yes
+  roles:
+    - docker

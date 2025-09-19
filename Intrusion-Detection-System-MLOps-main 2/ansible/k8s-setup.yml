@@ -1,0 +1,6 @@
+---
+- name: Setup Kubernetes (Minikube & kubectl)
+  hosts: local
+  become: yes
+  roles:
+    - k8s
